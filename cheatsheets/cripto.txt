@@ -1,0 +1,5 @@
+Notas rápidas de criptografía para CTF:
+- Base64, Base32, Base85
+- XOR
+- RSA
+- Hashes y cracking con john/hashcat

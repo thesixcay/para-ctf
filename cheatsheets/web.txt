@@ -1,0 +1,5 @@
+Notas rápidas de Web Exploitation:
+- SQLi
+- XSS
+- LFI/RFI
+- SSRF, CSRF, IDOR

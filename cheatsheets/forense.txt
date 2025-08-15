@@ -1,0 +1,4 @@
+Notas rápidas de forense:
+- Metadatos con exiftool
+- Extracción con binwalk y foremost
+- Análisis PCAP con Wireshark

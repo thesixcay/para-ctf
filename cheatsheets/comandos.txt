@@ -1,0 +1,35 @@
+Comandos básicos CTF por categoría:
+    
+[Reconocimiento / OSINT]
+whois dominio.com
+nslookup dominio.com
+dig dominio.com ANY
+sublist3r -d dominio.com
+amass enum -d dominio.com
+gobuster dir -u http://objetivo -w /usr/share/wordlists/dirb/common.txt
+
+[Criptografía]
+echo "SGVsbG8=" | base64 -d
+xxd archivo.bin
+hashid "hash"
+john --wordlist=/usr/share/wordlists/rockyou.txt hash.txt
+
+[Web Exploitation]
+sqlmap -u "http://objetivo.com/index.php?id=1" --dbs
+<script>alert(1)</script>
+http://objetivo.com/index.php?page=../../../../etc/passwd
+
+[Forense]
+strings archivo.bin
+binwalk archivo.jpg
+foremost -i archivo.jpg -o salida/
+wireshark captura.pcap
+
+[Reverse Engineering]
+strings binario
+ltrace ./binario
+ghidra
+
+[Pwn]
+gdb ./vulnerable
+pwntools en Python
